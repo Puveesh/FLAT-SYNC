@@ -1,4 +1,4 @@
-# FLAT SYNC – Smart Roommate Finding & Cooperative Living Platform
+# FLAT SYNC – Flexible Living And Tenancy Synchronisation
 
 **Find Your People. Sync Your Living.**
 
