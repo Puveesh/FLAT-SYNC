@@ -1,0 +1,12 @@
+1. React.js – Frontend framework/library.
+2. Spring Boot – Backend framework.
+3. Spring Web – REST API development.
+4. Spring Data JPA – Database interaction.
+5. Spring Security – Authentication and authorization.
+6. Hibernate ORM – Object-relational mapping.
+7. Tailwind CSS – Frontend CSS framework.
+8. React Router DOM – Frontend routing.
+9. Spring WebSocket – Real-time communication.
+10. Spring Boot Test – Backend testing framework.
+11. JUnit 5 – Unit testing framework.
+12. React Testing Library – Frontend component testing framework.

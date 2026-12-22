@@ -1,0 +1,11 @@
+{
+  "model_name": "random_forest_compatibility",
+  "version": "0.1.0",
+  "status": "placeholder",
+  "features": [
+    "cleanliness_diff",
+    "same_smoking",
+    "same_pets",
+    "same_sleep"
+  ]
+}
